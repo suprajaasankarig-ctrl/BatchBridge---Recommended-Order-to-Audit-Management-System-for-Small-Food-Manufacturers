@@ -1,0 +1,1 @@
+"""BatchBridge application package."""
